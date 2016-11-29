@@ -1,1 +1,1 @@
-*WordPress 소개페이지 입니다~
+#WordPress 소개페이지 입니다~

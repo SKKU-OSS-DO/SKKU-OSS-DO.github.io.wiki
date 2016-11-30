@@ -1,5 +1,7 @@
 ## Wordpress
 
+![wordpress](https://s.w.org/about/images/logos/wordpress-logo-stacked-rgb.png)
+
 목차  
 
 1. [개요](#introduce)  

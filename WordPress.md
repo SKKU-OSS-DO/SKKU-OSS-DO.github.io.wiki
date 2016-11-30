@@ -14,6 +14,9 @@
 <a name="introduce"/>
 ## 개요
 
+공식 홈페이지 : [Wordpress][wordpresslink]
+[wordpresslink]: https://wordpress.org/
+
 <a name="history"/>
 ## 역사
 

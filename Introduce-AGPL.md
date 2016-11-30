@@ -1,7 +1,7 @@
 ### GNU Affero GPL v3.0
 
-[Headers](#headers)
-[Emphasis](#emphasis)
+1. [Headers](#headers)
+2. [Emphasis](#emphasis)
 
 
 <a name="headers"/>

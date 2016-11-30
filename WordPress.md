@@ -1,7 +1,6 @@
 ## Wordpress
 
   목차  
-
 1. [개요](#introduce)  
 2. [역사](#history)  
 3. [구조](#structure)

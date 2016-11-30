@@ -1,12 +1,11 @@
 ## Wordpress
 
-  목차  
+목차  
+
 1. [개요](#introduce)  
 2. [역사](#history)  
 3. [구조](#structure)
-
 4. [장점](#pros)
-
 5. [단점](#cons)
 
 

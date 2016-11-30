@@ -1,6 +1,6 @@
 ## GNU Affero GPL v3.0
 
-  목차
+  목차  
 1. [유래](#history)  
 2. [GPL과의 관계](#gpl)  
 

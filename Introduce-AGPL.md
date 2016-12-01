@@ -4,7 +4,7 @@ Affero GPL의 핵심은 응용 프로그램 서비스 제공 업체(ASP)가 기�
 ###링크  
 * [Affero GPL - GNU 홈페이지] (https://www.gnu.org/licenses/agpl-3.0.html)  
 * [Affero 홈페이지] (http://affero.org/) (GNU에게 라이센스 관리를 넘김)  
-* [affero wiki] (https://en.wikipedia.org/wiki/Affero_General_Public_License)  
+* [Affero wiki] (https://en.wikipedia.org/wiki/Affero_General_Public_License)  
 
 ##목차  
 1. [유래](#history)  

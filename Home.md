@@ -1,6 +1,6 @@
 # SKKU OSS Team.Do wiki
 
-###목차 
+##목차 
 
 1. [WordPress 소개](https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/WordPress)
 

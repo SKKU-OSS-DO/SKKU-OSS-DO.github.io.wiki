@@ -10,6 +10,10 @@ Affero GPL의 핵심은 응용 프로그램 서비스 제공 업체(ASP)가 기�
 1. [유래](#history)  
 2. [GPL과의 관계](#gpl)  
 
+[^11ffffff
+
+[^1]:fgggggg
+
 
 <a name="history"/>
 ## 유래

@@ -9,7 +9,7 @@ Affero GPL의 핵심은 응용 프로그램 서비스 제공 업체(ASP)가 기�
 ##목차  
 1. [유래](#history)  
 2. [GPL과의 관계](#gpl)  
-
+3. [실효성(예제 사례)](#example)
 
 <a name="history"/>
 ## 유래
@@ -18,3 +18,6 @@ Affero GPL의 핵심은 응용 프로그램 서비스 제공 업체(ASP)가 기�
 <a name="gpl"/>
 ## GPL과의 관계
 AGPL은 GPL v3와 상호 호환성의 형태를 위한 조항(각 라이센스의 13항)을 가지고 있다.
+
+<a name="example"/>
+## 실효성

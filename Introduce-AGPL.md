@@ -41,8 +41,8 @@ AGPL 저작물인 Linux 드라이버를 사용하고 있기 때문에 결합된 
 * LGPL이 나오게 된 계기
 상용 Library와 동일한 기능을 제공하는 Library에 GNU와 같은 엄격한 라이센스를 적용하게 되면, 개발자들이 Library의 사용을 안하게 됩니다. 오히려 이미 널리 사용되고 있는 상용 Library와 동일한 기능을 제공하는 Library를 LGPL로 배포하여 그 사용을 장려하고 사실상의 표준으로 유도하는 점과 관련된 다른 오픈 소스 소프트웨어를 보다 더 많이 사용할 수 있도록 하겠다는 것이 LGPL을 만든 FSF의 전략이다.
 
-*LPGL 규정 
-1. 소프트웨어를 배포하는 경우 LGPL에 의해 배포된다는 사실 명시
+* LPGL 규정 
 
+1. 소프트웨어를 배포하는 경우 LGPL에 의해 배포된다는 사실 명시
 2. LGPL Library의 일부를 수정하는 경우 수정한 Library를 LGPL에 의해 소스 코드 공개
 3. LGPL Library에 응용프로그램을 링크시킬(Static과 Dynamic Linking 모두) 경우 해당 응용프로그램의 소스를 공개할 필요 없음. 다만 사용자가 Library 수정 후 동일한 실행 파일을 생성할 수 있도록 Static Linking시에는 응용프로그램의 Object Code를 제공해야 함

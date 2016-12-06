@@ -8,14 +8,15 @@ Affero GPL의 핵심은 응용 프로그램 서비스 제공 업체(ASP)가 기�
 * [Affero 홈페이지] (http://affero.org/) (GNU에게 라이센스 관리를 넘김)  
 * [GNU Affero wiki] (https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License)  
 * [Affero wiki] (https://en.wikipedia.org/wiki/Affero_General_Public_License)  
+* [한국 GNU 사이트] (http://korea.gnu.org)
+* [AGPL 번역 - 한국 GNU] (http://korea.gnu.org/documents/copyleft/oagpl.ko.html)
 
 ##목차  
 1. [유래](#history)  
 2. [AGPL 특징](#agpl)  
-3. [GPL과의 호환](#gpl)  
-4. [실효성(예제 사례)](#example)
-5. [단점](#dis)
-6. [LGPL과의 관계](#lgpl)
+3. [실효성(예제 사례)](#example)
+4. [단점](#dis)
+5. [LGPL과의 관계](#lgpl)
 
 <a name="history"/>
 ## 유래
@@ -31,11 +32,6 @@ AGPL은 GPL 3판에 추가될 내용을 먼저 담고 있는 사용허가서의 
     창작할 때 이러한 기능을 제외시킬 수 없습니다. 또한 개작된 프로그램이나 2차적 프로그램의  
     전체 원시 코드의 전송을 HTTP로 즉시 요청할 수 있는 기회를 컴퓨터 네트워크를 통해  
     프로그램을 작동시키는 모든 사용자에게 동등하게 제공해야 합니다.  
-
-
-<a name="gpl"/>
-## GPL과의 호환
-AGPL은 GPL v3와 상호 호환성의 형태를 위한 조항(각 라이센스의 13항)을 가지고 있다. 
 
 <a name="example"/>
 ## 실효성

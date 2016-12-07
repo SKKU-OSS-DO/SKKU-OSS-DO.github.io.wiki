@@ -70,3 +70,5 @@ Wordpress의 기본 시스템이라고 할 수 있으며 GNU GPL License로 개�
 
 <a name="web"/s>
 ## 6. 워드프레스가 사용된 웹사이트
+* KB 락스타 : [www.kbrockstar.com][link1]
+[link1]: https://www.kbrockstar.com

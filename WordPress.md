@@ -4,15 +4,15 @@
 
 ##목차  
 
-1. [개요](#introduce)  
-2. [역사](#history)  
-3. [구조](#structure)  
-   3.1 [코어](#core)  
-   3.2 [테마](#theme)  
-   3.3 [플러그인](#plugin)
-4. [장점](#pros)
-5. [단점](#cons)
-6. [WP웹사이트](#web)
+####1. [개요](#introduce)  
+####2. [역사](#history)  
+####3. [구조](#structure)  
+   ####3.1 [코어](#core)  
+   ####3.2 [테마](#theme)  
+   ####3.3 [플러그인](#plugin)
+####4. [장점](#pros)
+####5. [단점](#cons)
+####6. [WP웹사이트](#web)
 
 <a name="introduce"/>
 ## 1. 개요

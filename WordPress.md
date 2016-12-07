@@ -70,7 +70,12 @@ Wordpress의 기본 시스템이라고 할 수 있으며 GNU GPL License로 개�
 
 <a name="web"/s>
 ## 6. 워드프레스가 사용된 웹사이트
+#### 국내 사례
 * KB 락스타 : [www.kbrockstar.com][link1]
 [link1]: https://www.kbrockstar.com/
 * 연합뉴스 티비 : [youhapnestv.co.kr][link2]
 [link2]: http://www.youhapnestv.co.kr/
+* 서울시 홈페이지 : [www.seoul.go.kr][link3]
+[link3]: http://www.seoul.go.kr/main/index.html
+
+#### 해외사례

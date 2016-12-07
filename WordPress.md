@@ -78,7 +78,7 @@ Wordpress의 기본 시스템이라고 할 수 있으며 GNU GPL License로 개�
 * 서울시 홈페이지 : [www.seoul.go.kr][link3]
 [link3]: http://www.seoul.go.kr/main/index.html
 
-### 해외사례
+### 해외 사례
 * 소니뮤직 : [www.sonymusic.com][link4]
 [link4]: https://www.sonymusic.com/
 * 메르세데스 벤츠 : [www.mercedes-benz.com][link5]

@@ -12,29 +12,32 @@
 <a name="introduce"/>
 ## 활동 소개(작성중)
 
-발표자료 공개
-팀 이슈 관리
-News Feed
+* 발표자료 공개
+* 팀 이슈 관리
+* News Feed
 
 <a name="activity">
 ## Github 활용(작성중)
 
-Wiki - WordPress
-Wiki - AGPL 3.0
-Issues - Milestone
-Issues - Label
-Issues - Assignee
-Issues - Comments
-News Feed - Watch
-News Feed - Follow
+* Wiki - WordPress
+* Wiki - AGPL 3.0
+* Issues - Milestone
+* Issues - Label
+* Issues - Assignee
+* Issues - Comments
+* News Feed - Watch
+WordPress/WordPress, Automattic/wp-calypso, Yoast/wordpress-seo
+* News Feed - Follow
+Staylor - WordPress, Aduth - wp-calypso, Andizer -– wordpress-seo
+
 
 <a name="static"/>
 ## 정적 홈페이지(작성중)
 
-팀원, 역할 소개
-발표자료 
-튜토리얼
-커뮤니티공헌
+* 팀원, 역할 소개
+* 발표자료 
+* 튜토리얼
+* 커뮤니티공헌
 
 ##링크  
 * [SKKU-OSS-DO - Wiki] (https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki)  

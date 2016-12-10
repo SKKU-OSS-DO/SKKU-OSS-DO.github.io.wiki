@@ -28,7 +28,7 @@
 * News Feed - Watch
 WordPress/WordPress, Automattic/wp-calypso, Yoast/wordpress-seo
 * News Feed - Follow
-Staylor - WordPress, Aduth - wp-calypso, Andizer -– wordpress-seo
+Staylor - WordPress, Aduth - wp-calypso, Andizer - wordpress-seo
 
 
 <a name="static"/>

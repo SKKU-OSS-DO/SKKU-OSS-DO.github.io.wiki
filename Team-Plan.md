@@ -1,1 +1,45 @@
-작성중...
+
+# 도팀 팀 구성발표 소개
+
+(개요)
+
+##목차  
+1. [활동 소개](#introduce)  
+2. [Github 활용](#activity)  
+3. [정적 홈페이지](#static)
+4. [일정](#schedule)
+
+<a name="introduce"/>
+## 활동 소개
+
+발표자료 공개
+팀 이슈 관리
+News Feed
+
+<a name="activity">
+## Github 활용
+
+Wiki - WordPress
+Wiki - AGPL 3.0
+Issues - Milestone
+Issues - Label
+Issues - Assignee
+Issues - Comments
+News Feed - Watch
+News Feed - Follow
+
+<a name="static"/>
+## 정적 홈페이지
+
+팀원, 역할 소개
+발표자료 
+튜토리얼
+커뮤니티공헌
+
+##링크  
+* [SKKU-OSS-DO - Wiki] (https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki)  
+* [SKKU-OSS-DO - Issues] (https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/issues)
+* [WordPress - Github] (https://github.com/WordPress/WordPress)  
+* [Calypso - Github] (https://github.com/Automattic/wp-calypso)  
+* [Yoast - Github] (https://github.com/Yoast/wordpress-seo)
+* [SKKU-OSS-DO - 정적홈페이지] (https://skku-oss-do.github.io/SHG/)

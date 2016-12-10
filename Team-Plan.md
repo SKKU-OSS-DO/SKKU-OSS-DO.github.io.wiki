@@ -1,7 +1,7 @@
 
-# 도팀 팀 구성발표 소개
+# 도팀 팀 구성발표 소개(작성중)
 
-(개요)
+개요
 
 ##목차  
 1. [활동 소개](#introduce)  
@@ -10,14 +10,14 @@
 4. [일정](#schedule)
 
 <a name="introduce"/>
-## 활동 소개
+## 활동 소개(작성중)
 
 발표자료 공개
 팀 이슈 관리
 News Feed
 
 <a name="activity">
-## Github 활용
+## Github 활용(작성중)
 
 Wiki - WordPress
 Wiki - AGPL 3.0
@@ -29,7 +29,7 @@ News Feed - Watch
 News Feed - Follow
 
 <a name="static"/>
-## 정적 홈페이지
+## 정적 홈페이지(작성중)
 
 팀원, 역할 소개
 발표자료 

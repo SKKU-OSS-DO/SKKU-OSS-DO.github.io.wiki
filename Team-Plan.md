@@ -1,6 +1,6 @@
 
 # 도팀 팀 구성발표 소개
-
+![Team plan](http://i68.tinypic.com/ipmlw8.png)
 개요
 
 ##목차  

@@ -39,6 +39,11 @@ Staylor - WordPress, Aduth - wp-calypso, Andizer - wordpress-seo
 * 튜토리얼
 * 커뮤니티공헌
 
+<a name="schedule"/>
+## 일정(작성중)
+
+
+
 ##링크  
 * [SKKU-OSS-DO - Wiki] (https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki)  
 * [SKKU-OSS-DO - Issues] (https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/issues)

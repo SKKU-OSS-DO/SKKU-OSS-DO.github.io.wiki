@@ -29,11 +29,9 @@ WordPress를 이용한 Github page를 제작하는 튜토리얼을 만들고 한
 * Wiki - WordPress
 
 Wiki는 Github 사이트에서 제공하는 섹션 중 하나로 README가 프로젝트에 관한 간략한 설명을 제공한다면 Wiki는 사용법, 설계 과정, 매니페스토 등 좀더 자세한 정보를 제공합니다. 우리 팀이 OSS 프로젝트 조사 발표에서 조사했던 WordPRess에 대한 자료를 Wiki에 공개합니다.
-https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/WordPress
 * Wiki - AGPL 3.0
 
 OSS 라이선스 조사 발표에서 다뤘던 AGPL 3.0에 대한 자료도 Wiki에 공개합니다.
-https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/Introduce-AGPL
 * Issues - Milestone
 
 Github는 프로젝트에 관련된 이슈들을 트래킹하는 Git Issues 섹션을 제공합니다. Pull request, 팀 멤버, 다른 이슈, 링크 등에 대한 참조 기능을 제공하여 이슈를  쉽게 공유하고 토론하도록 도와줍니다. Milestone은 기간, 프로젝트와 같은 특정 토픽에 따라 분류된 이슈들의 모음입니다. 우리는 기간에따라 이슈들을 분류할 예정입니다.

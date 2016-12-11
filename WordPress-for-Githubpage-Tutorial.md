@@ -1,1 +1,42 @@
-### 튜토리얼~
+# 튜토리얼
+
+##목차  
+
+####1. [목표](#target)  
+####2. [WordPress](#wp)  
+####3. [Static Output 플러그인](#stout)  
+####4. [GitHub 적용](#upload)
+####5. [결과](#example)
+
+<a name="target"/>
+## 1. 목표
+
+우리의 목표는 WordPress를 통해 Github Page를 꾸미는 데에 있다.
+이미 WordPress를 사용 중이여서, 그 웹 페이지를 그대로 Github에 이식하고 싶은 사람이나, 
+Github Page를 꾸미려는데 WordPress의 테마를 이용해서 꾸미려는 사람을 그 대상으로 한다.
+
+<a name="wp"/>
+## 2. WordPress
+중략
+
+<a name="stout"/>
+## 3. Static Output 플러그인
+
+플러그인으로 [WP Static HTML Output](https://wordpress.org/plugins/static-html-output-plugin/)을 이용한다.
+![플러그인 설치](https://raw.githubusercontent.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/master/img4wiki/plugin.jpg)
+위와 같이 플러그인 페이지에 가서 "Ad New"버튼을 눌러 WP Static HTML Output 플러그인을 설치한 후, 
+설치 후에 그 플러그인을 Activate한다.
+
+![플러그인 사용](https://raw.githubusercontent.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/master/img4wiki/realUse.jpg)
+Activate를 한 후에는 위와 같이 Tools탭에 WP Static HTML Output이라는 메뉴가 생성되어 있다.
+Generate Zip archive of whole site를 체크한 후에, Base Url에는 루트페이지가 될 주소를 적어준다.
+(ex)이 repo페이지 경우에는 https://skku-oss-do.github.io라고 적는다)
+
+<a name="upload"/>
+## 4. GitHub 적용
+
+
+<a name="example"/>
+## 5. 결과
+* [page1](https://skku-oss-do.github.io/SHG/)
+* [page2](https://skku-oss-do.github.io/KDY/)

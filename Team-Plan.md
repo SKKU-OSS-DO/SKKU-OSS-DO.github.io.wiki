@@ -1,7 +1,6 @@
 
 # 도팀 팀 구성발표 소개
 ![Team plan](http://i64.tinypic.com/i1lbvb.png)
-
 ##목차  
 1. [활동 소개](#introduce)  
 2. [Github 활용](#activity)  

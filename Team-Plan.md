@@ -42,7 +42,7 @@ Staylor - WordPress, Aduth - wp-calypso, Andizer - wordpress-seo
 <a name="schedule"/>
 ## 일정(작성중)
 
-http://i64.tinypic.com/2wdrsjr.jpg
+![Team plan](http://i64.tinypic.com/2wdrsjr.jpg)
 
 ##링크  
 * [SKKU-OSS-DO - Wiki] (https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki)  

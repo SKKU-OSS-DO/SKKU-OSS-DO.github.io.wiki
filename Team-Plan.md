@@ -60,7 +60,7 @@ Staylor - WordPress, Aduth - wp-calypso, Andizer - wordpress-seo
 * [WordPress 소개] (https://skku-oss-do.github.io/KDY/archives/14/)
 * [AGPL 3.0 소개] (https://skku-oss-do.github.io/KDY/archives/16/)
 * [News feed 관리] (https://skku-oss-do.github.io/KDY/archives/category/newsfeed/)
-* [] (https://skku-oss-do.github.io/SHG/)
+* [WordPress Github page] (https://skku-oss-do.github.io/SHG/)
 
 <a name="schedule"/>
 ## 일정

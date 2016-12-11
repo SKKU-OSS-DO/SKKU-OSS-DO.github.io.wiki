@@ -8,4 +8,4 @@
 
 3. [팀 활동 계획 소개](https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/Team-Plan)
 
-4. [튜토리얼](https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/WordPress-make-static-output-tutorial-for-github-page)
+4. [튜토리얼](https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/WordPress-for-Githubpage-Tutorial)

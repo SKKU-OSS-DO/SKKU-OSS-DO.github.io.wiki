@@ -29,8 +29,8 @@ Github Page를 꾸미려는데 WordPress의 테마를 이용해서 꾸미려는 
 
 ![플러그인 사용](https://raw.githubusercontent.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/master/img4wiki/realUse.jpg)
 Activate를 한 후에는 위와 같이 Tools탭에 WP Static HTML Output이라는 메뉴가 생성되어 있다.
-Generate Zip archive of whole site를 체크한 후에, Base Url에는 루트페이지가 될 주소를 적어준다.
-(ex)이 repo페이지 경우에는 https://skku-oss-do.github.io라고 적는다)
+Generate Zip archive of whole site를 체크한 후에, Base Url에는 루트페이지가 될 주소를 적어준다.[^예] <br>
+
 "Generate"버튼을 누르고 조금 기다린 후에 Download Archive가 생긴다.
 그 링크를 누르면 .zip형태로 파일을 다운할 수 있다.
 다운한 파일을 압축 해제해서 살펴보면, 상당히 깊은 디렉토리 구조로 되어 있는데, 
@@ -46,3 +46,5 @@ index.html파일이 나올 때까지 들어가면 그 위치가 루트 페이지
 ## 5. 결과
 * [page1](https://skku-oss-do.github.io/SHG/)
 * [page2](https://skku-oss-do.github.io/KDY/)
+
+[^예]: 이 repo페이지 경우에는 https://skku-oss-do.github.io라고 적는다.

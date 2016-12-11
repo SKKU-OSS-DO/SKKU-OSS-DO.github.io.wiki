@@ -1,5 +1,5 @@
 
-# 도팀 팀 구성발표 소개(작성중)
+# 도팀 팀 구성발표 소개
 
 개요
 
@@ -10,14 +10,14 @@
 4. [일정](#schedule)
 
 <a name="introduce"/>
-## 활동 소개(작성중)
+## 활동 소개
 
 * 발표자료 공개
 * 팀 이슈 관리
 * News Feed
 
 <a name="activity">
-## Github 활용(작성중)
+## Github 활용
 
 * Wiki - WordPress
 * Wiki - AGPL 3.0
@@ -32,7 +32,7 @@ Staylor - WordPress, Aduth - wp-calypso, Andizer - wordpress-seo
 
 
 <a name="static"/>
-## 정적 홈페이지(작성중)
+## 정적 홈페이지
 
 * 팀원, 역할 소개
 * 발표자료 
@@ -40,7 +40,7 @@ Staylor - WordPress, Aduth - wp-calypso, Andizer - wordpress-seo
 * 커뮤니티공헌
 
 <a name="schedule"/>
-## 일정(작성중)
+## 일정
 
 ![Team plan](http://i64.tinypic.com/2wdrsjr.jpg)
 

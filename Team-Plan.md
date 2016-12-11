@@ -13,7 +13,7 @@
 
 * Github 활용
 
-Github는 히스토리를 관리하기 위한 다양한 기능을 제공하고 있습니다. 우리 팀은 그 중에서 Wiki를 활용하여 오픈소스 소프트웨어와 오픈소스 라이선스에 대해 조사했던 자료들을 관리할 계획입니다. 또 Github의 Issues 기능을 이용해서 발표자료와 정적 홈페이지에 대한 이슈 트래킹을 할 예정입니다. 그리고 Watch 와 Follow 기능을 활용해서 관심있는 프로젝트나 사용자에게서 받은 Newsfeed를 Github 사이트와 정적 홈페이지를 통해 관리할 예정입니다.
+Github는 히스토리를 관리하기 위한 다양한 기능을 제공하고 있습니다. 우리 팀은 그 중에서 Wiki를 활용하여 오픈소스 소프트웨어와 오픈소스 라이선스에 대해 조사했던 자료들을 관리할 계획입니다. 또 Github의 Issues를 활용하여 발표자료와 정적 홈페이지에 대한 이슈 트래킹을 할 예정입니다. 그리고 Watch 와 Follow 기능을 활용해서 관심있는 프로젝트나 사용자에게서 받은 Newsfeed를 Github 사이트와 정적 홈페이지를 통해 관리할 예정입니다.
 
 * 정적 홈페이지 제작
 
@@ -27,8 +27,14 @@ WordPress를 이용한 Github page를 제작하는 튜토리얼을 만들고 한
 ## Github 활용
 
 * Wiki - WordPress
+
+https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/WordPress
 * Wiki - AGPL 3.0
+
+https://github.com/SKKU-OSS-DO/SKKU-OSS-DO.github.io/wiki/Introduce-AGPL
 * Issues - Milestone
+
+
 * Issues - Label
 * Issues - Assignee
 * Issues - Comments

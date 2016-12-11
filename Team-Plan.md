@@ -10,10 +10,13 @@
 <a name="introduce"/>
 ## 활동 소개
 
-* 발표자료 공개
-* 팀 이슈 관리
-* News Feed
+* Github 활용
 
+* 정적 홈페이지 제작
+팀내 이슈를 생성하고 관리합니다.
+* 커뮤니티 공헌
+팀에서 Follow하는 사용자나 Watch하는 프로젝트를 등록하고 관리합니다.
+ 
 <a name="activity">
 ## Github 활용
 

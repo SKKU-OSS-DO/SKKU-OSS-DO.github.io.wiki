@@ -51,14 +51,13 @@ index.html파일이 나올 때까지 들어가면 그 위치가 루트 페이지
 ## Trouble issue
 ####1.Simply Static (WP Plugin)
 - Mobile Theme 적용 안됨 (12/01_2016)
-- Magic 
 
 ####2.WP Static Html Output (WP Plugin)
 - Shadow DOM으로 이루어 진 홈페이지 경우 index.html(1kb)로 정상적인 사용 불가 (12/03_2016)
 
 ####3.HTTrack (windows)
-- Traffic deny 
-- GithubPage 
+- (Waring) Traffic deny 
+- GithubPage (12/07_2016)
 'The page at 'https://skku-oss-do.github.io/SHG/' was loaded over HTTPS, but requested an insecure font 'http://fonts.gstatic.com/s/tulpenone/v6/zIBZqHVchKl0ZjPbCjECkvk_vArhqVIZ0nv9q090hN8.woff2'. This request has been blocked; the content must be served over HTTPS.'
 =>Change to '//fonts.gstatic.com/s/tulpenone/v6/zIBZqHVchKl0ZjPbCjECkvk_vArhqVIZ0nv9q090hN8.woff2'
 
